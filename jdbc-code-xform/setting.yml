@@ -1,0 +1,11 @@
+id: 2
+savedName: setting2
+condition:
+  encoding: UTF-8
+transform:
+  encoding: UTF-8
+  forceAliasColumn: false
+  useForeignKey: false
+  useExpMap: true
+  queryMode: ENTITY_QUERY
+savedTime: 2025/4/8 10:32:04

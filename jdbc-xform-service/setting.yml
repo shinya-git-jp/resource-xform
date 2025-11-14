@@ -1,0 +1,11 @@
+id: 1
+savedName: 123asdf
+condition:
+  encoding: UTF-16
+transform:
+  encoding: UTF-8
+  forceAliasColumn: true
+  useForeignKey: false
+  useExpMap: true
+  queryMode: ENTITY_QUERY
+savedTime: 2025/4/7 15:07:11

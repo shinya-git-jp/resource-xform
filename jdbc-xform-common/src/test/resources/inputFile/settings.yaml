@@ -1,0 +1,16 @@
+db:
+# gef-daoリポジトリテーブルにアクセスする時の接続情報を設定します。
+    url: jdbc:dbtype://IP:PORT/dbscheme?useUnicode=true
+    dbType: mysql
+    schema: dbschema
+    username: dbusername
+    password: dbpassword
+reservedWords:
+# gef-dao Virtual Entityに設定されている各種予約語をツールに連携します。
+    primaryKeyColumn: "objectID"
+    exclusiveKeyColumn: "ExclusiveFG"
+    companyCodeColumn: "CompanyCD"
+    insertedUserIdColumn: RegisteredPerson
+    insertedDateColumn: RegisteredDT
+    updatedUserIdColumn: UpdatedPerson
+    updatedDateColumn: UpdatedDT

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Entity phyName="TestTable" database="MainDataSource">
+	<Columns>
+		<Column name="objectID" phyName="objectID" type="Varchar" size="36" />
+		<Column name="ID" phyName="ID" type="Varchar" size="10" />
+		<Column name="name" phyName="name" type="Varchar" size="20"  nullsOrderType="NULLLAST"/>
+		<Column name="registeredDT" phyName="registeredDT" type="Date" generate="registeredDT" />
+		<Column name="updatedDT" phyName="updatedDT" type="Timestamp" generate="updatedDT" />
+		<Column name="exclusiveFG" phyName="exclusiveFG" type="Varchar" size="36" exclusiveKey="true" />
+		<Column name="testChar" phyName="testChar" type="Char" size="36" />
+		<Column name="testBoolean" phyName="testBoolean" type="Boolean" />
+		<Column name="testNumeric" phyName="testNumeric" type="Numeric" size="36" />
+		<Column name="testShort" phyName="testShort" type="Short" size="36" />
+		<Column name="testInteger" phyName="testInteger" type="Integer" size="36" />
+		<Column name="testLong" phyName="testLong" type="Long" size="36" />
+		<Column name="testFloat" phyName="testFloat" type="Float" size="36" />
+		<Column name="testDouble" phyName="testDouble" type="Double" size="36" />
+		<Column name="testText" phyName="testText" type="Text" />
+	</Columns>
+	<PrimaryKey>
+        <ReferenceColumn refName="objectID"/>
+        <ReferenceColumn refName="ID"/>
+    </PrimaryKey>
+	<UniqueKeys>
+		<UniqueKey name="itemNAKey">
+			<ReferenceColumn refName="objectID" />
+		</UniqueKey>
+		<UniqueKey name="itemNAKey2">
+			<ReferenceColumn refName="objectID" />
+			<ReferenceColumn refName="name" />
+		</UniqueKey>
+	</UniqueKeys>
+</Entity>
